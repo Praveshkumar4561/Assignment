@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #E6F0FA;
+    color: #333333;
+    font-family: sans-serif;
+    letter-spacing: 1px;
+    line-height: 1.6;
+    word-spacing: 2px;
+}
+
+.login-page {
+    background: url('https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1280&q=80') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.registration-page {
+    background: url('https://images.unsplash.com/photo-1521790797524-b2497295b8a0?auto=format&fit=crop&w=1280&q=80') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 15px;
+    padding: 2.5rem;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.login-card .form-control {
+    border-radius: 50px;
+    padding: 0.75rem 1rem;
+    border: none;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.2);
+}
+
+.login-card h2 {
+    color: #fff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.login-card button {
+    background: #fff;
+    color: #5e2bff;
+    border-radius: 50px;
+    border: none;
+    padding: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+.login-card button:hover {
+    background: #5e2bff;
+    color: white;
+}
+
+.login-card a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.login-card a:hover {
+    color: #E0B0FF;
+    text-decoration: underline;
+}
+
+@media (max-width: 769px) {
+    .login-card {
+        padding: 1.5rem;
+        width: 100%;
+    }
+}
+
+.mobile-sidebar {
+    position: fixed;
+    top: 0;
+    left: -70%;
+    width: 70%;
+    max-width: 400px;
+    height: 100%;
+    background-color: #f8f9fa;
+    z-index: 1050;
+    overflow-y: auto;
+    transition: left 0.3s ease;
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.3);
+}
+
+.mobile-sidebar.open {
+    left: 0;
+}
+
+.mobile-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1040;
+}
+
+aside.admin-sidebar {
+    width: 240px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #f8faf9;
+    border-right: 1px solid rgba(0, 0, 0, 0.08);
+    overflow-y: auto;
+}
+
+.content-wrapper {
+    margin-top: 20px;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+@media (min-width: 768px) {
+    .content-wrapper {
+        margin-left: 240px;
+        max-width: calc(100% - 240px);
+    }
+
+    .mobile-navbar-toggle {
+        display: none !important;
+    }
+}
+
+.list-group .list-group-item {
+    border: 0;
+    border-radius: 6px;
+}
